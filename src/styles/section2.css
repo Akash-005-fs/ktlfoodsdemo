@@ -1,0 +1,86 @@
+.sec2main {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sec2main .bg-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.sec2main .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+.sec2main .content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 1.5rem;
+  max-width: 800px;
+}
+
+.sec2main .content .tag {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.75rem;
+  font-family: sans-serif;
+}
+
+.sec2main .content h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 400;
+  color: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.2;
+  margin: 0 0 1.5rem;
+}
+
+.sec2main .content .cta-btn {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.95);
+  color: #111;
+  font-size: 0.95rem;
+  font-weight: 500;
+  font-family: sans-serif;
+  padding: 0.65rem 1.75rem;
+  border-radius: 999px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.sec2main .content .cta-btn:hover {
+  background: #ffffff;
+  transform: scale(1.03);
+}
+
+@media (max-width: 600px) {
+  .sec2main .content h1 {
+    font-size: 1.8rem;
+  }
+
+  .sec2main .content .tag {
+    font-size: 0.78rem;
+  }
+
+  .sec2main .content .cta-btn {
+    font-size: 0.88rem;
+    padding: 0.6rem 1.4rem;
+  }
+}

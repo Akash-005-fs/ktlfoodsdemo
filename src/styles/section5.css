@@ -1,0 +1,258 @@
+/* ================================================
+   Section 5 — Where to Find Us
+   · Desktop : phone left | text right, both over teal
+   · Split   : teal 70% height | white 30% height
+   · Mobile  : phone as faded background watermark,
+               all text on top, everything in teal
+   ================================================ */
+
+/* ---------- Root wrapper ---------- */
+.s5-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ---------- Dual-tone backgrounds ---------- */
+.s5-bg-teal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70%;          /* teal covers top 70% */
+  background-color: rgb(255, 255, 255);
+  z-index: 0;
+}
+
+.s5-bg-white {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 30%;          /* white only bottom 30% */
+  background-color: #000000;
+  z-index: 0;
+}
+
+/* ---------- Inner flex row ---------- */
+.s5-inner {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  align-items: stretch;
+  min-height: 520px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ---------- Phone column (left) ---------- */
+.s5-phone-col {
+  flex: 0 0 44%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 0;
+  position: relative;
+  z-index: 10;
+}
+
+.s5-phone-img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  /* phone bottom sits exactly on the teal/white seam */
+  margin-bottom: 0;
+  filter: drop-shadow(0 30px 50px rgba(0, 0, 0, 0.4));
+}
+
+/* ---------- Text column (right) — all inside teal zone ---------- */
+.s5-text-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* top-padding pushes text into teal zone only */
+  padding: 60px 0 60px 52px;
+  color: #000000;
+}
+
+/* ---------- Title ---------- */
+.s5-title {
+  font-size: 3.2rem;
+  font-weight: 900;
+  line-height: 1.0;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  margin: 0 0 40px 0;
+}
+
+/* ---------- Info blocks ---------- */
+.s5-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.s5-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.s5-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #000000;
+  margin: 0;
+}
+
+.s5-text {
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: #000000;
+  margin: 0;
+}
+
+/* WhatsApp link */
+.s5-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #055145;
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: color 0.2s;
+}
+.s5-wa:hover { color: #8a1010; }
+
+.s5-wa-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #25d366;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.s5-wa-dot svg {
+  width: 13px;
+  height: 13px;
+  color: #2d2121;
+}
+
+/* Email */
+.s5-email {
+  color: #000000;
+  font-size: 0.88rem;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.s5-email:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Opening hours */
+.s5-hours {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.s5-hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.83rem;
+  color: #ffffff;
+  padding: 4px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.s5-hours li:last-child { border-bottom: none; }
+.s5-hours li span:first-child {
+  font-weight: 600;
+  min-width: 68px;
+}
+
+
+/* ================================================
+   MOBILE — phone becomes a faded background
+   All content stacks in the teal area
+   ================================================ */
+@media (max-width: 860px) {
+
+  /* Full height teal — no white strip on mobile */
+  .s5-bg-teal {
+    height: 100%;
+  }
+  .s5-bg-white {
+    display: none;
+  }
+
+  .s5-inner {
+    flex-direction: column;
+    min-height: auto;
+    padding: 0;
+    position: relative;
+  }
+
+  /* Phone floats behind as watermark */
+  .s5-phone-col {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    flex: none;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .s5-phone-img {
+    max-width: 260px;
+    opacity: 0.18;          /* ghost watermark */
+    filter: drop-shadow(none) grayscale(20%);
+    margin-bottom: 0;
+    margin-right: -20px;
+  }
+
+  /* Text sits above phone watermark */
+  .s5-text-col {
+    position: relative;
+    z-index: 5;
+    padding: 50px 28px 50px 28px;
+    flex: none;
+  }
+
+  .s5-title {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .s5-title {
+    font-size: 1.9rem;
+  }
+
+  .s5-phone-img {
+    max-width: 200px;
+    opacity: 0.14;
+  }
+
+  .s5-text-col {
+    padding: 40px 20px;
+  }
+}

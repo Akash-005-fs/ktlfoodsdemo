@@ -1,0 +1,337 @@
+/* ── Base ── */
+.landmain {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  background-color: rgba(56, 139, 211, 0.762);
+}
+
+
+/* ── Navbar ── */
+.navbar {
+  height: 11.3vh;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2.5rem;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.logo-img {
+  height: 59px;
+  width: auto;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: rgba(56, 139, 211, 0.9);
+}
+
+
+/* ── Cart ── */
+.nav-cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: #333;
+}
+
+.nav-cart:hover {
+  color: rgba(56, 139, 211, 0.9);
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background-color: rgba(56, 139, 211, 0.9);
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 700;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* ── Hamburger ── */
+.ham-btn {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.ham-bar {
+  display: block;
+  width: 26px;
+  height: 2.5px;
+  background-color: #333;
+  border-radius: 2px;
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.ham-btn.open .ham-bar:nth-child(1) {
+  transform: translateY(4.25px) rotate(45deg);
+}
+
+.ham-btn.open .ham-bar:nth-child(2) {
+  transform: translateY(-4.25px) rotate(-45deg);
+}
+
+
+/* ── Hero ── */
+.hero {
+height: 88.7vh;
+width: 100%;
+background-color: #333;
+display: flex;
+position: relative;
+}
+
+.herovideo {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  display: flex;
+  z-index: 1;
+  background-color: antiquewhite;
+  overflow: hidden; /* keeps video contained */
+}
+
+.herovideo video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* makes video responsive and fills container */
+}
+
+
+
+
+.herooverlay{
+       height: 100%;
+    width: 100%;
+    position: absolute;
+    display: flex;
+    z-index: 2;
+    background-color: rgba(0, 0, 0, 0.43); 
+}
+
+
+.herotexts{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    display: flex;
+    z-index: 3;
+    background-color: rgba(201, 36, 138, 0);  
+    align-items: center;
+    
+}
+
+
+.textd {
+  height: 250px;
+  width: 500px;
+  background-color: rgba(0, 8, 15, 0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-left: 5%;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0 28px;
+  box-sizing: border-box;
+}
+
+.slide-content {
+  text-align: center;
+  width: 100%;
+}
+
+.slide-enter {
+  animation: slideInRight 0.35s ease forwards;
+}
+
+.slide-exit {
+  animation: slideOutLeft 0.35s ease forwards;
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(60px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideOutLeft {
+  from { opacity: 1; transform: translateX(0); }
+  to   { opacity: 0; transform: translateX(-60px); }
+}
+
+.slide-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  padding: 3px 12px;
+  border-radius: 99px;
+  margin-bottom: 10px;
+}
+
+.slide-headline {
+  font-size: 40px;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.explore-btn {
+  padding: 10px 28px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  background: transparent;
+  color: #ffffff;
+  border: 1.5px solid #ffffff;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.15s;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.explore-btn:hover {
+  background: #ffffff;
+  color: #000000;
+  transform: translateY(-2px);
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(186, 117, 23, 0.35); }
+  50%       { box-shadow: 0 0 0 8px rgba(186, 117, 23, 0); }
+}
+
+
+
+@media (max-width: 768px) {
+  .textd {
+    width: 88vw;
+    height: auto;
+    padding: 22px 20px;
+    margin-left: 0;
+    align-self: center;
+  }
+
+  .slide-headline {
+    font-size: 18px;
+  }
+
+  .slide-tag {
+    font-size: 10px;
+  }
+
+  .explore-btn {
+    font-size: 12px;
+    padding: 9px 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .textd {
+    width: 92vw;
+    padding: 18px 16px;
+  }
+
+  .slide-headline {
+    font-size: 16px;
+  }
+}
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .ham-btn {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.2rem;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: white;
+    padding: 1.2rem 2.5rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+
+
+.herotexts{
+
+
+justify-content: center;
+
+
+}
+
+
+
+
+.textd{
+
+margin-left: 0%;
+
+}
+
+
+
+
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 1.2rem;
+  }
+
+  .logo-img {
+    height: 34px;
+  }
+
+
+}
