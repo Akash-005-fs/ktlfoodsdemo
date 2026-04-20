@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/ktlfoodsdemo/static/css/main.a3f144d7.css",
+    "main.js": "/ktlfoodsdemo/static/js/main.9a5e11bd.js",
+    "static/js/453.f260af38.chunk.js": "/ktlfoodsdemo/static/js/453.f260af38.chunk.js",
+    "static/media/ea food.mp4": "/ktlfoodsdemo/static/media/ea food.3449fed65c9148fdcee9.mp4",
+    "static/media/h22.png": "/ktlfoodsdemo/static/media/h22.fd1f36076429d094f9c5.png",
+    "static/media/logo (5).png": "/ktlfoodsdemo/static/media/logo (5).b53d43db22c3c9fee5c7.png",
+    "static/media/freshcrabs.png": "/ktlfoodsdemo/static/media/freshcrabs.11474232d9a36d1c5d2d.png",
+    "static/media/tigershrimps.png": "/ktlfoodsdemo/static/media/tigershrimps.98736838cf8f4cd675fd.png",
+    "static/media/countrymutton.png": "/ktlfoodsdemo/static/media/countrymutton.ba9eb2e3dcf516a0d3d2.png",
+    "static/media/wholefish.png": "/ktlfoodsdemo/static/media/wholefish.7379c2659b21dc91b0ab.png",
+    "static/media/premiumfishes.png": "/ktlfoodsdemo/static/media/premiumfishes.0b3696f191643bd05c4b.png",
+    "static/media/rottiandchips.png": "/ktlfoodsdemo/static/media/rottiandchips.7c10552e8c7cce4adc34.png",
+    "static/media/fishsteaks.png": "/ktlfoodsdemo/static/media/fishsteaks.dbf20e8a762020af985f.png",
+    "static/media/cleanedsquid.png": "/ktlfoodsdemo/static/media/cleanedsquid.51362ee95b37168704e0.png",
+    "static/media/cleanedsquids.png": "/ktlfoodsdemo/static/media/cleanedsquids.3182cfcf0e16e59488c8.png",
+    "index.html": "/ktlfoodsdemo/index.html",
+    "main.a3f144d7.css.map": "/ktlfoodsdemo/static/css/main.a3f144d7.css.map",
+    "main.9a5e11bd.js.map": "/ktlfoodsdemo/static/js/main.9a5e11bd.js.map",
+    "453.f260af38.chunk.js.map": "/ktlfoodsdemo/static/js/453.f260af38.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a3f144d7.css",
+    "static/js/main.9a5e11bd.js"
+  ]
+}
