@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/ktlfoodsdemo/static/css/main.a3f144d7.css",
-    "main.js": "/ktlfoodsdemo/static/js/main.9a5e11bd.js",
+    "main.js": "/ktlfoodsdemo/static/js/main.8f549e63.js",
     "static/js/453.f260af38.chunk.js": "/ktlfoodsdemo/static/js/453.f260af38.chunk.js",
     "static/media/ea food.mp4": "/ktlfoodsdemo/static/media/ea food.3449fed65c9148fdcee9.mp4",
     "static/media/h22.png": "/ktlfoodsdemo/static/media/h22.fd1f36076429d094f9c5.png",
@@ -17,11 +17,11 @@
     "static/media/cleanedsquids.png": "/ktlfoodsdemo/static/media/cleanedsquids.3182cfcf0e16e59488c8.png",
     "index.html": "/ktlfoodsdemo/index.html",
     "main.a3f144d7.css.map": "/ktlfoodsdemo/static/css/main.a3f144d7.css.map",
-    "main.9a5e11bd.js.map": "/ktlfoodsdemo/static/js/main.9a5e11bd.js.map",
+    "main.8f549e63.js.map": "/ktlfoodsdemo/static/js/main.8f549e63.js.map",
     "453.f260af38.chunk.js.map": "/ktlfoodsdemo/static/js/453.f260af38.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.a3f144d7.css",
-    "static/js/main.9a5e11bd.js"
+    "static/js/main.8f549e63.js"
   ]
 }
